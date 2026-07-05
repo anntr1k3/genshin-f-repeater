@@ -1,0 +1,17 @@
+# Build outputs
+GenshinFRepeater.exe
+dist/
+release/
+
+# Local/editor files
+.vscode/
+.idea/
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+
+# PowerShell/Windows leftovers
+*.ps1xml
+*.pssc
+*.psd1.tmp
